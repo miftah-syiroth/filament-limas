@@ -109,7 +109,7 @@ test('downloads a zip of png sheets when more than one page of items are selecte
     expect($response->headers->get('content-disposition'))->toContain('item-barcodes.zip');
 });
 
-test('renders a single barcode label at ninety four by twenty seven millimeters', function (): void {
+test('renders a single barcode label at ninety nine by twenty seven millimeters', function (): void {
     [$item] = createBarcodePrintItem('LABEL001');
     $item->load(['model', 'location', 'room']);
 
@@ -120,7 +120,7 @@ test('renders a single barcode label at ninety four by twenty seven millimeters'
     expect($size)->not->toBeFalse()
         ->and($size[0])->toBe($generator->labelWidthPx())
         ->and($size[1])->toBe($generator->labelHeightPx())
-        ->and($generator->labelWidthPx())->toBe(1110)
+        ->and($generator->labelWidthPx())->toBe(1169)
         ->and($generator->labelHeightPx())->toBe(319);
 });
 

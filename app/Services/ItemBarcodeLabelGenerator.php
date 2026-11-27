@@ -14,18 +14,18 @@ class ItemBarcodeLabelGenerator
 {
     public const int DPI = 300;
 
-    public const float LABEL_WIDTH_MM = 94.0;
+    public const float LABEL_WIDTH_MM = 99.0;
 
     public const float LABEL_HEIGHT_MM = 27.0;
 
-    public const float A4_WIDTH_MM = 297.0;
+    public const float A4_WIDTH_MM = 210.0;
 
-    public const float A4_HEIGHT_MM = 210.0;
+    public const float A4_HEIGHT_MM = 297.0;
 
-    public const int COLUMNS = 3;
+    public const int COLUMNS = 2;
 
-    /** 7 × 27mm labels + 2mm gaps fit on A4 landscape with ~5mm page margins. */
-    public const int ROWS = 7;
+    /** 10 × 27mm labels + 2mm gaps fit on A4 portrait with ~5mm page margins. */
+    public const int ROWS = 10;
 
     public const float INNER_PADDING_MM = 1.0;
 
